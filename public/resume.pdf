@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 800
+>>
+stream
+BT
+/F1 16 Tf
+100 750 Td
+(Bunjamin Ismaili) Tj
+0 -25 Td
+(Full Stack Developer) Tj
+0 -20 Td
+(Email: bunjamin@example.com | Phone: +1 (555) 123-4567) Tj
+0 -20 Td
+(Location: New York, NY) Tj
+0 -40 Td
+(PROFESSIONAL EXPERIENCE) Tj
+0 -25 Td
+(Senior Full Stack Developer - Tech Solutions Inc. (2022-Present)) Tj
+0 -15 Td
+(• Led development of scalable web applications using React, Node.js, and cloud technologies) Tj
+0 -15 Td
+(• Increased application performance by 40% through optimization) Tj
+0 -15 Td
+(• Led a team of 5 developers on major projects) Tj
+0 -15 Td
+(• Implemented CI/CD pipelines reducing deployment time by 60%) Tj
+0 -30 Td
+(Frontend Developer - Digital Agency Co. (2020-2022)) Tj
+0 -15 Td
+(• Developed responsive web applications and mobile-first designs for various clients) Tj
+0 -15 Td
+(• Built 20+ client websites with 100% mobile responsiveness) Tj
+0 -15 Td
+(• Reduced page load times by 35% on average) Tj
+0 -15 Td
+(• Mentored 3 junior developers) Tj
+0 -30 Td
+(Junior Web Developer - StartupXYZ (2019-2020)) Tj
+0 -15 Td
+(• Started career building web applications and learning modern development practices) Tj
+0 -15 Td
+(• Developed first production application from scratch) Tj
+0 -15 Td
+(• Learned React, Node.js, and database management) Tj
+0 -15 Td
+(• Contributed to open-source projects) Tj
+0 -40 Td
+(EDUCATION) Tj
+0 -25 Td
+(Bachelor of Science in Computer Science - University of Technology (2015-2019)) Tj
+0 -15 Td
+(GPA: 3.8/4.0 | Boston, MA) Tj
+0 -25 Td
+(Full Stack Web Development Bootcamp - Tech Academy (2019)) Tj
+0 -15 Td
+(Top 5% of cohort | Online) Tj
+0 -40 Td
+(SKILLS) Tj
+0 -25 Td
+(Frontend: React, Next.js, TypeScript, Tailwind CSS, Redux, Vue.js) Tj
+0 -20 Td
+(Backend: Node.js, Express.js, Python, Django, Laravel, PostgreSQL) Tj
+0 -20 Td
+(Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD, Git, Linux) Tj
+0 -20 Td
+(Design: Figma, Adobe XD, Sketch, Photoshop, Illustrator, Principle) Tj
+0 -40 Td
+(CERTIFICATIONS) Tj
+0 -20 Td
+(• AWS Certified Solutions Architect) Tj
+0 -20 Td
+(• Google Cloud Professional Developer) Tj
+0 -20 Td
+(• Certified Scrum Master (CSM)) Tj
+0 -20 Td
+(• React Developer Certification) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000274 00000 n 
+0000001126 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1975
+%%EOF
+
